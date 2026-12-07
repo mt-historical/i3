@@ -8,551 +8,564 @@ msgstr ""
 "Project-Id-Version: i3\n"
 "Report-Msgid-Bugs-To: \n"
 "POT-Creation-Date: 2026-08-21 14:16+0000\n"
-"PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
-"Last-Translator: Automatically generated\n"
-"Language-Team: none\n"
+"PO-Revision-Date: 2026-12-07 00:55+0000\n"
+"Last-Translator: Wuzzy <Wuzzy@disroot.org>\n"
+"Language-Team: German <https://translate.luanti.ch/projects/mt-mods/i3/de/>\n"
 "Language: de\n"
 "MIME-Version: 1.0\n"
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
 "Plural-Forms: nplurals=2; plural=n != 1;\n"
+"X-Generator: Weblate 2026.8.1\n"
 
 #: src/api.lua
 msgid "Inventory"
-msgstr ""
+msgstr "Inventar"
 
 #: src/api.lua
 msgid "Digging"
-msgstr ""
+msgstr "Graben"
 
 #: src/api.lua
 msgid "Digging (by chance)"
-msgstr ""
+msgstr "Graben (mit Zufall)"
 
 #: src/api.lua
 msgid "Sort items by name (A-Z)"
-msgstr ""
+msgstr "Ggnst. nach Namen sortieren (A-Z)"
 
 #: src/api.lua
 msgid "Sort items by number of items per stack"
-msgstr ""
+msgstr "Ggnst. nach max. Stapelgröße sortieren"
 
 #: src/api.lua
 msgid "All"
-msgstr ""
+msgstr "Alle"
 
 #: src/api.lua
 msgid "Nodes"
-msgstr ""
+msgstr "Blöcke"
 
 #: src/api.lua
 msgid "Items"
-msgstr ""
+msgstr "Gegenstände"
 
 #: src/bags.lua
 msgid "There is already a bag"
-msgstr ""
+msgstr "Hier ist bereits eine Tasche"
 
 #: src/bags.lua
 msgid "This is not a bag"
-msgstr ""
+msgstr "Dies ist keine Tasche"
 
 #: src/bags.lua
 msgid "@1 (@2% full)"
-msgstr ""
+msgstr "@1 (@2% voll)"
 
 #: src/fields.lua
 msgid "Teleported to: @1"
-msgstr ""
+msgstr "Teleportiert nach: @1"
 
 #: src/fields.lua
 msgid "Welcome back home!"
-msgstr ""
+msgstr "Willkommen zurück zu Hause!"
 
 #: src/fields.lua
 msgid "You already have set a waypoint at this position"
-msgstr ""
+msgstr "Sie haben an dieser Position bereits einen Wegpunkt"
 
 #: src/fields.lua
 msgid "Your Minetest client needs updating"
-msgstr ""
+msgstr "Ihr Minetest-Client muss aktualisiert werden"
 
 #: src/groups.lua
 msgid "Any dye"
-msgstr ""
+msgstr "Beliebiger Farbstoff"
 
 #: src/groups.lua
 msgid "Any coal"
-msgstr ""
+msgstr "Beliebige Kohle"
 
 #: src/groups.lua
 msgid "Any sand"
-msgstr ""
+msgstr "Beliebiger Sand"
 
 #: src/groups.lua
 msgid "Any tree"
-msgstr ""
+msgstr "Beliebiger Baum"
 
 #: src/groups.lua
 msgid "Any wool"
-msgstr ""
+msgstr "Beliebige Wolle"
 
 #: src/groups.lua
 msgid "Any glass"
-msgstr ""
+msgstr "Beliebiges Glas"
 
 #: src/groups.lua
 msgid "Any stick"
-msgstr ""
+msgstr "Beliebiger Stock"
 
 #: src/groups.lua
 msgid "Any stone"
-msgstr ""
+msgstr "Beliebiger Stein"
 
 #: src/groups.lua
 msgid "Any fence"
-msgstr ""
+msgstr "Beliebiger Zaun"
 
 #: src/groups.lua
 msgid "Any carpet"
-msgstr ""
+msgstr "Beliebiger Teppich"
 
 #: src/groups.lua
 msgid "Any flower"
-msgstr ""
+msgstr "Beliebige Blume"
 
 #: src/groups.lua
 msgid "Any leaves"
-msgstr ""
+msgstr "Beliebige Blätter"
 
 #: src/groups.lua
 msgid "Any vessel"
-msgstr ""
+msgstr "Beliebiges Gefäß"
 
 #: src/groups.lua
 msgid "Any wood planks"
-msgstr ""
+msgstr "Beliebige Holzplanken"
 
 #: src/groups.lua
 msgid "Any mushroom"
-msgstr ""
+msgstr "Beliebiger Pilz"
 
 #: src/groups.lua
 msgid "Any red flower"
-msgstr ""
+msgstr "Beliebige rote Blume"
 
 #: src/groups.lua
 msgid "Any blue flower"
-msgstr ""
+msgstr "Beliebige blaue Blume"
 
 #: src/groups.lua
 msgid "Any black flower"
-msgstr ""
+msgstr "Beliebige schwarze Blume"
 
 #: src/groups.lua
 msgid "Any white flower"
-msgstr ""
+msgstr "Beliebige weiße Blume"
 
 #: src/groups.lua
 msgid "Any green flower"
-msgstr ""
+msgstr "Beliebige grüne Blume"
 
 #: src/groups.lua
 msgid "Any orange flower"
-msgstr ""
+msgstr "Beliebige orange Blume"
 
 #: src/groups.lua
 msgid "Any yellow flower"
-msgstr ""
+msgstr "Beliebige gelbe Blume"
 
 #: src/groups.lua
 msgid "Any violet flower"
-msgstr ""
+msgstr "Beliebige violette Blume"
 
 #: src/groups.lua
 msgid "Any red dye"
-msgstr ""
+msgstr "Beliebiger roter Farbstoff"
 
 #: src/groups.lua
 msgid "Any blue dye"
-msgstr ""
+msgstr "Beliebiger blauer Farbstoff"
 
 #: src/groups.lua
 msgid "Any grey dye"
-msgstr ""
+msgstr "Beliebiger grauer Farbstoff"
 
 #: src/groups.lua
 msgid "Any pink dye"
-msgstr ""
+msgstr "Beliebiger rosa Farbstoff"
 
 #: src/groups.lua
 msgid "Any cyan dye"
-msgstr ""
+msgstr "Beliebiger türkiser Farbstoff"
 
 #: src/groups.lua
 msgid "Any black dye"
-msgstr ""
+msgstr "Beliebiger schwarzer Farbstoff"
 
 #: src/groups.lua
 msgid "Any white dye"
-msgstr ""
+msgstr "Beliebiger weißer Farbstoff"
 
 #: src/groups.lua
 msgid "Any brown dye"
-msgstr ""
+msgstr "Beliebiger brauner Farbstoff"
 
 #: src/groups.lua
 msgid "Any green dye"
-msgstr ""
+msgstr "Beliebiger grüner Farbstoff"
 
 #: src/groups.lua
 msgid "Any orange dye"
-msgstr ""
+msgstr "Beliebiger orange Farbstoff"
 
 #: src/groups.lua
 msgid "Any yellow dye"
-msgstr ""
+msgstr "Beliebiger gelber Farbstoff"
 
 #: src/groups.lua
 msgid "Any violet dye"
-msgstr ""
+msgstr "Beliebiger violetter Farbstoff"
 
 #: src/groups.lua
 msgid "Any magenta dye"
-msgstr ""
+msgstr "Beliebiger magenta Farbstoff"
 
 #: src/groups.lua
 msgid "Any dark grey dye"
-msgstr ""
+msgstr "Beliebiger dunkelgrauer Farbstoff"
 
 #: src/groups.lua
 msgid "Any dark green dye"
-msgstr ""
+msgstr "Beliebiger dunkelgrüner Farbstoff"
 
 #: src/gui.lua
 msgid "Unknown Item (@1)"
-msgstr ""
+msgstr "Unbekannter Gegenstand (@1)"
 
 #: src/gui.lua
 msgid "Achievements: @1 of @2 (@3)"
-msgstr ""
+msgstr "Errungenschaften: @1 von @2 (@3)"
 
 #: src/gui.lua
 msgid "Secret award"
-msgstr ""
+msgstr "Geheime Auszeichnung"
 
 #: src/gui.lua
 msgid "Unlock this award to find out what it is"
-msgstr ""
+msgstr "Schalten Sie diese Auszeichnung frei, um herauszufinden, was sie ist"
 
 #: src/gui.lua
 msgid "New waypoint:"
-msgstr ""
+msgstr "Neuer Wegpunkt:"
 
 #: src/gui.lua
 msgid "Add waypoint"
-msgstr ""
+msgstr "Webpunkt hinzufügen"
 
 #: src/gui.lua
 msgid "[Click to teleport]"
-msgstr ""
+msgstr "[Klicken zum Teleportieren]"
 
 #: src/gui.lua
 msgid "Remove waypoint"
-msgstr ""
+msgstr "Wegpunkt entfernen"
 
 #: src/gui.lua
 msgid "Change color"
-msgstr ""
+msgstr "Farbe ändern"
 
 #: src/gui.lua
 msgid "Preview the waypoint area"
-msgstr ""
+msgstr "Vorschau des Wegpunktgebiets"
 
 #: src/gui.lua
 msgid "Show waypoint"
-msgstr ""
+msgstr "Wegpunkt anzeigen"
 
 #: src/gui.lua
 msgid "Hide waypoint"
-msgstr ""
+msgstr "Wegpunkt verbergen"
 
 #: src/gui.lua
 msgid "Rename the bag"
-msgstr ""
+msgstr "Tasche umbenennen"
 
 #: src/gui.lua
 msgid "Helmet"
-msgstr ""
+msgstr "Helm"
 
 #: src/gui.lua
 msgid "Chest"
-msgstr ""
+msgstr "Brustplatte"
 
 #: src/gui.lua
 msgid "Leggings"
-msgstr ""
+msgstr "Hose"
 
 #: src/gui.lua
 msgid "Boots"
-msgstr ""
+msgstr "Stiefel"
 
 #: src/gui.lua
 msgid "Shield"
-msgstr ""
+msgstr "Schild"
 
 #: src/gui.lua
 msgid "Armor level"
-msgstr ""
+msgstr "Rüstungsstufe"
 
 #: src/gui.lua
 msgid "Armor healing"
-msgstr ""
+msgstr "Rüstungsheilung"
 
 #: src/gui.lua
 msgid "Confirm trash?"
-msgstr ""
+msgstr "Wirklich wegwerfen?"
 
 #: src/gui.lua
 msgid "Yes"
-msgstr ""
+msgstr "Ja"
 
 #: src/gui.lua
 msgid "No"
-msgstr ""
+msgstr "Nein"
 
 #: src/gui.lua
 msgid "Home"
-msgstr ""
+msgstr "Zuhause"
 
 #: src/gui.lua
 msgid "Style"
-msgstr ""
+msgstr "Stil"
 
 #: src/gui.lua
 msgid "Sorting"
-msgstr ""
+msgstr "Sortierung"
 
 #: src/gui.lua
 msgid "No home set"
-msgstr ""
+msgstr "Kein Zuhause festgelegt"
 
 #: src/gui.lua
 msgid "Set home"
-msgstr ""
+msgstr "Zuhause festlegen"
 
 #: src/gui.lua
 msgid "Hide tabs"
-msgstr ""
+msgstr "Tabs verbergen"
 
 #: src/gui.lua
 msgid "Legacy inventory"
-msgstr ""
+msgstr "Veraltetes Inventar"
 
 #: src/gui.lua
 msgid "HUD description"
-msgstr ""
+msgstr "HUD-Beschreibung"
 
 #: src/gui.lua
 msgid "Font size"
-msgstr ""
+msgstr "Schriftgröße"
 
 #: src/gui.lua
 msgid "Enable this option to change the style of the right panel"
-msgstr ""
+msgstr "Aktivieren Sie diese Option, um den Stil des rechten Paneels zu ändern"
 
 #: src/gui.lua
 msgid "Enable this option to set the classic inventory size in Minetest"
 msgstr ""
+"Aktivieren Sie diese Option, um die klassische Inventargröße in Minetest "
+"festzulegen"
 
 #: src/gui.lua
 msgid "Enable this option to show the wielded item description in your HUD"
 msgstr ""
+"Aktivieren Sie diese Option, um die Beschreibung des getragenen Gegenstands "
+"in Ihrer HUD anzuzeigen"
 
 #: src/gui.lua
 msgid "Enable this option to collapse the inventory list by grouping some items"
 msgstr ""
+"Aktivieren Sie diese Option, um die Inventarliste mittels Gruppierung "
+"einiger Gegenstände zu reduzieren"
 
 #: src/gui.lua
 msgid "Compression"
-msgstr ""
+msgstr "Kompression"
 
 #: src/gui.lua
 msgid "Reverse mode"
-msgstr ""
+msgstr "Umgekehrter Modus"
 
 #: src/gui.lua
 msgid "Ignore hotbar"
-msgstr ""
+msgstr "Schnellleiste ignorieren"
 
 #: src/gui.lua
 msgid "Automation"
-msgstr ""
+msgstr "Automation"
 
 #: src/gui.lua
 msgid "Sorting method:"
-msgstr ""
+msgstr "Sortiermethode:"
 
 #: src/gui.lua
 msgid "Enable this option to compress your inventory"
-msgstr ""
+msgstr "Aktivieren Sie diese Option, um Ihr Inventar zu komprimieren"
 
 #: src/gui.lua
 msgid "Enable this option to sort your inventory in reverse order"
 msgstr ""
+"Aktivieren Sie diese Option, um Ihr Inventar in umgekehrter Reihenfolge zu "
+"sortieren"
 
 #: src/gui.lua
 msgid "Enable this option to sort your inventory except the hotbar slots"
 msgstr ""
+"Aktivieren Sie diese Option, um Ihr Inventar außer in den Plätzen der "
+"Schnellleiste zu sortieren"
 
 #: src/gui.lua
 msgid "Enable this option to sort your inventory automatically"
-msgstr ""
+msgstr "Aktivieren Sie diese Option, um Ihr Inventar automatisch zu sortieren"
 
 #: src/gui.lua
 msgid "Clear inventory"
-msgstr ""
+msgstr "Inventar leeren"
 
 #: src/gui.lua
 msgid "Sort inventory"
-msgstr ""
+msgstr "Inventar sortieren"
 
 #: src/gui.lua
 msgid "Settings"
-msgstr ""
+msgstr "Einstellungen"
 
 #: src/gui.lua
 msgid "Go home"
-msgstr ""
+msgstr "Nach Hause gehen"
 
 #: src/gui.lua
 msgid "Any item belonging to the groups: @1"
-msgstr ""
+msgstr "Beliebiger Gegenstand, der zu diesen Gruppen gehört: @1"
 
 #: src/gui.lua
 msgid "Cooking time: @1"
-msgstr ""
+msgstr "Kochdauer: @1"
 
 #: src/gui.lua
 msgid "Burning time: @1"
-msgstr ""
+msgstr "Brenndauer: @1"
 
 #: src/gui.lua
 msgid "Replaced by @1 on smelting"
-msgstr ""
+msgstr "Wird durch @1 beim Schmelzen ersetzt"
 
 #: src/gui.lua
 msgid "Replaced by @1 on burning"
-msgstr ""
+msgstr "Wird beim Brennen durch @1 ersetzt"
 
 #: src/gui.lua
 msgid "Replaced by @1 on crafting"
-msgstr ""
+msgstr "Wird beim Fertigen durch @1 ersetzt"
 
 #: src/gui.lua
 msgid "Repairable by step of @1"
-msgstr ""
+msgstr "Reparierbar um @1"
 
 #: src/gui.lua
 msgid "@1 of chance to drop"
-msgstr ""
+msgstr "@1 Abwurfchance"
 
 #: src/gui.lua
 msgid "Only drop if using one of these tools: @1"
-msgstr ""
+msgstr "Abwurf nur mit eines dieser Werkzeuge: @1"
 
 #: src/gui.lua
 msgid "Only drop if using this tool: @1"
-msgstr ""
+msgstr "Abwurf nur mit diesem Werkzeug: @1"
 
 #: src/gui.lua
 msgid "Shapeless"
-msgstr ""
+msgstr "Formlos"
 
 #: src/gui.lua
 msgid "Cooking"
-msgstr ""
+msgstr "Kochen"
 
 #: src/gui.lua
 msgid "Custom recipe"
-msgstr ""
+msgstr "Eigenes Rezept"
 
 #: src/gui.lua
 msgid "Usage @1 of @2"
-msgstr ""
+msgstr "Verwendung @1 von @2"
 
 #: src/gui.lua
 msgid "Recipe @1 of @2"
-msgstr ""
+msgstr "Rezept @1 von @2"
 
 #: src/gui.lua
 msgid "Unbookmark this item"
-msgstr ""
+msgstr "Lesezeichen von Gegenstand entfernen"
 
 #: src/gui.lua
 msgid "Bookmark this item"
-msgstr ""
+msgstr "Lesezeichen auf diesen Gegenstand setzen"
 
 #: src/gui.lua
 msgid "Unable to bookmark this item, limit reached"
 msgstr ""
+"Es konnte auf diesen Gegenstand kein Lesezeichen gesetzt werden, das Limit "
+"wurde erreicht"
 
 #: src/gui.lua
 msgid "Back to item list"
-msgstr ""
+msgstr "Zurück zur Gegenstandsliste"
 
 #: src/gui.lua
 msgid "Quick Crafting"
-msgstr ""
+msgstr "Schnelfertigung"
 
 #: src/gui.lua
 msgid "Craft (×@1)"
-msgstr ""
+msgstr "Fertigen (×@1)"
 
 #: src/gui.lua
 msgid "Missing materials for crafting"
-msgstr ""
+msgstr "Fehlende Fertigungsmaterialien"
 
 #: src/gui.lua
 msgid "No recipes"
-msgstr ""
+msgstr "Keine Rezepte"
 
 #: src/gui.lua
 msgid "No usages"
-msgstr ""
+msgstr "Keine Verwendungen"
 
 #: src/gui.lua
 msgid "Search"
-msgstr ""
+msgstr "Suchen"
 
 #: src/gui.lua
 msgid "Search..."
-msgstr ""
+msgstr "Suchen …"
 
 #: src/gui.lua
 msgid "Clear"
-msgstr ""
+msgstr "Leeren"
 
 #: src/gui.lua
 msgid "Go to page:"
-msgstr ""
+msgstr "Gehe zur Seite:"
 
 #: src/gui.lua
 msgid "No item to show"
-msgstr ""
+msgstr "Keinen Gegenstand anzuzeigen"
 
 #: src/gui.lua
 msgid "Collect items to reveal more recipes"
-msgstr ""
+msgstr "Sammeln Sie Gegenstände auf, um mehr Rezepte aufzudecken"
 
 #: src/gui.lua
 msgid "Click to hide"
-msgstr ""
+msgstr "Klicken zum Verbergen"
 
 #: src/gui.lua
 msgid "Click to expand"
-msgstr ""
+msgstr "Klicken zum Erweitern"
 
 #: src/gui.lua
 msgid "Bookmarks"
-msgstr ""
+msgstr "Lesezeichen"
